@@ -1,28 +1,80 @@
-# Hello👋, I am Pavlo Polezhay
+# Hello 👋, I'm Pavlo Polezhai
 
-- Java Back-end Developer
+### Java / Full Stack Developer
 
-## Technologies & Tools
+Software Developer with **3 years of commercial experience**
+in developing and maintaining web applications.
 
-- Java, OOP, SOLID, Java 17
-- Spring, Spring Security, Spring Web
-- Hibernate, SQL, HTML & CSS
-- Git, Github, Docker, Swagger
-- PostgreSQL, Liquibase, MapStruct
+Specializing in **Java, Spring Boot, and React**, with experience
+in cloud technologies and AI-powered solutions using
+**Microsoft Azure, Spring AI, and Claude**.
 
-## Experience
+## 🛠 Technologies & Tools
 
-- Possess experience in building REST APIs.
-- Seasoned in working with MySQL.
-- Worked with Swagger and implement it in my projects.
-- Proficient in using Docker and Version Control System (Git).
-- Skilled in C# development.
-- Worked not only for backend implementation, but also had experience with HTML and CSS.
+### Backend
+- Java 17, Spring Boot, Spring Security, Spring Web
+- Spring Data JPA, Hibernate, RESTful APIs
+- Spring AI, JPA, Liquibase, MapStruct
+- Maven, Gradle
 
-## Summary
+### Frontend
+- JavaScript, TypeScript, React
+- HTML5, CSS3
 
-- Strong Core Java developer with extensive hands-on experience.
-- A passion for clean code, focused on delivering the highest quality product.
-- Experienced in building distributed, high performance, concurrent and reliable Java software.
-- High level of responsibility and dedication to improving and troubleshooting programs.
-- Willingness to learn new technologies.
+### Databases
+- PostgreSQL, MySQL
+- SQL, JPA/Hibernate
+
+### Cloud & AI
+- Microsoft Azure
+- Spring AI, Claude AI
+- LLM Integration
+
+### DevOps & Tools
+- Docker, Docker Compose
+- Jenkins, CI/CD
+- Git, GitHub, GitLab
+- Swagger / OpenAPI
+
+### Testing
+- JUnit, Mockito
+- Testcontainers
+- Unit & Integration Testing
+
+### Principles & Architecture
+- Object-Oriented Programming (OOP)
+- SOLID Principles
+- Microservices Architecture
+- Clean Code
+- REST API Design
+
+## 💼 Experience
+
+- 3 years of commercial experience in software development.
+- Experienced in designing, developing, and maintaining
+  RESTful APIs using Java and Spring Boot.
+- Worked on full-stack web applications using React
+  and Java-based backend services.
+- Experience with relational databases,
+  including PostgreSQL and MySQL.
+- Familiar with cloud technologies and services
+  provided by Microsoft Azure.
+- Experience integrating AI-powered solutions
+  using Spring AI and Claude.
+- Worked with Git, Docker, and CI/CD tools
+  throughout the software development lifecycle.
+- Understanding of application security,
+  testing practices, and maintainable architecture.
+
+## 🚀 Summary
+
+- Passionate about developing reliable, scalable,
+  and maintainable software solutions.
+- Strong foundation in Java, Spring Boot,
+  RESTful APIs, and modern web development.
+- Interested in AI technologies, cloud computing,
+  and building intelligent applications.
+- Focused on clean code, SOLID principles,
+  and software engineering best practices.
+- Continuously improving technical skills
+  and exploring new technologies.
